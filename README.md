@@ -1,4 +1,11 @@
-## Hi there 👋
+## Hi there is Yolanda-hao
+大二计科在读，努力学习编码中~
+##学习方向
+-计算机基础
+-代码练习与项目记录~
+-云计算？数据分析？探索实习方向中
+###仓库用途
+存放日常学习记录以及练手项目
 
 <!--
 **yolanda-hao/Yolanda-hao** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
